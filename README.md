@@ -1,0 +1,1 @@
+# Desenvolvimento-de-Aplica-es-de-C-lculo-de-Sequ-ncias-L-gicas-
